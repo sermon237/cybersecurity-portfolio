@@ -5,13 +5,13 @@ I document what i learn by doing: labs, web hacking, network analysis and Python
 
 ## Projects
 1. Home SOC Lab - Coming soon
-2. SQL Injection on DVWA - Comin soon
+2. SQL Injection on DVWA - Coming soon
 3. Phishing PCAP Analysis with Wireshark - Coming soon
-4. Python Port Scanner - Coming doon
+4. Python Port Scanner - Coming soon
 5. Web Security Audit Report - Coming soon
 
 ## skills
 |Kali Linux | VirtualBox | Wireshark | Burp Suite | Python | DVWA | TryHackMe
 
 ## Contact
-Email:[sermonkellyndoyindoyi@gmail.com]
+Email:sermonkellyndoyindoyi@gmail.com
