@@ -18,7 +18,8 @@ I document what i learn by doing: labs, web hacking, network analysis and Python
                        - **What it does:** Scans common ports
                        (21, 22, 80, 443, 3306, 8080) and tells
                        you if they are OPEN or CLOSED
-6. Web Security Audit Report - Coming soon
+   ![Scanner Result](image_2026-12-02_131748713.png)
+7. Web Security Audit Report - Coming soon
 
 ## skills
 |Kali Linux | VirtualBox | Wireshark | Burp Suite | Python | DVWA | TryHackMe
