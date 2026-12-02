@@ -14,7 +14,7 @@ I document what i learn by doing: labs, web hacking, network analysis and Python
    800000
    ![SQL Injection Proof](image_2026-12-02_120141545.png)
 4. Phishing PCAP Analysis with Wireshark - Coming soon
-5. Python Port Scanner - **Status:** Done - [View Code](port-scanner .py)
+5. Python Port Scanner - **Status:** Done - [View Code](Port_scanner.py)
                        - **What it does:** Scans common ports
                        (21, 22, 80, 443, 3306, 8080) and tells
                        you if they are OPEN or CLOSED
