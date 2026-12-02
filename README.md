@@ -12,6 +12,7 @@ I document what i learn by doing: labs, web hacking, network analysis and Python
    logged in as Admin User without a
    password, and accessed Corporate account
    800000
+   ![SQL Injection Proof](image_2026-12-02_120141545.png)
 4. Phishing PCAP Analysis with Wireshark - Coming soon
 5. Python Port Scanner - **Status:** Done - [View Code](port-scanner.py)
                        - **What it does:** Scans common ports
